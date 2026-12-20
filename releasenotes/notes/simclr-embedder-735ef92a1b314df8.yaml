@@ -1,0 +1,6 @@
+---
+features:
+  - |
+    Added ``SimCLREmbedder`` for converted SimCLRv1 ResNet-50 checkpoints
+    at 1x, 2x and 4x width. Saved embedders include the backbone weights
+    and can be reloaded offline.

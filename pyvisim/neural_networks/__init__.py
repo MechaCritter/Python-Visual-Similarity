@@ -4,6 +4,7 @@ from .siamese import (
     BCESiameseNetwork,
     ContrastiveSiameseNetwork,
 )
+from .simclr import SimCLREmbedder
 from .triplet import TripletNeuralNetwork
 
 __all__ = [
@@ -11,5 +12,6 @@ __all__ = [
     "ClipEmbedder",
     "ContrastiveSiameseNetwork",
     "NeuralImageEmbedder",
+    "SimCLREmbedder",
     "TripletNeuralNetwork",
 ]
