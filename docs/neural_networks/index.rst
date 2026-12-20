@@ -14,6 +14,7 @@ Table of Contents
    bce_siamese/bce_siamese
    triplet/triplet
    clip/clip
+   simclr
    backbones/backbones
 
 Serialization
